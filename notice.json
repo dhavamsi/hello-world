@@ -1,0 +1,11 @@
+{
+  "fees": { "checked": "2026-12-27" },
+  "patta": { "ok": true, "ta": "பட்டா சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The Patta service has a problem right now. We are fixing it." },
+  "ec": { "ok": true, "ta": "வில்லங்கச் சான்று சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The EC service has a problem right now. We are fixing it." },
+  "fmb": { "ok": true, "ta": "FMB வரைபட சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The FMB sketch service has a problem right now. We are fixing it." },
+  "tslr": { "ok": true, "ta": "நகர நில அளவை (TSLR) சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The TSLR service has a problem right now. We are fixing it." },
+  "guideline": { "ok": true, "ta": "வழிகாட்டி மதிப்பு சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The guideline value service has a problem right now. We are fixing it." },
+  "areg": { "ok": true, "ta": "அ-பதிவேடு சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The A-Register service has a problem right now. We are fixing it." },
+  "poramboke": { "ok": true, "ta": "அரசு புறம்போக்கு நிலச் சரிபார்ப்பில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The government land check has a problem right now. We are fixing it." },
+  "status": { "ok": true, "ta": "விண்ணப்ப நிலை சேவையில் தற்போது சிக்கல் உள்ளது. சரி செய்து வருகிறோம்.", "en": "The application status service has a problem right now. We are fixing it." }
+}
